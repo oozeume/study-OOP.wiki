@@ -11,4 +11,5 @@
 
 - 예시
 type "bird"는 subtype "duck", "cuckoo", "ostrich"을 가지고 있고, 이 subtype 3개는 bird를 상속하는 bird type의 변형이다. 
-<img width="348" alt="스크린샷 2022-09-15 오전 9 10 29" src="https://user-images.githubusercontent.com/77391482/190284421-7b031676-a39a-4ec6-9d18-eebbc1bba451.png">
+<img width="347" alt="스크린샷 2022-09-15 오전 9 10 29" src="https://user-images.githubusercontent.com/77391482/190286698-188f8d51-dbfd-4b2e-a5d3-673d14e0823f.png">
+
